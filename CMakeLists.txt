@@ -1,9 +1,5 @@
-set(COMPONENT_SRCDIRS
-    "src"
+idf_component_register(
+    SRC_DIRS "src"
+    INCLUDE_DIRS "src"
+    REQUIRES arduino AsyncTCP
 )
-
-set(COMPONENT_ADD_INCLUDEDIRS
-    "src"
-)
-
-register_component()
